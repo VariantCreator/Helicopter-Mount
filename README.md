@@ -1,32 +1,45 @@
-# Helicopter Mount
+# Helicopter & Gyrocopter Mounts
 
-Scout in a single-seat Gyrocopter or carry a crew and their supplies across ICARUS in a transport helicopter.
+Scout the treeline in a single-seat Gyrocopter or take three friends and up to 750 kg of supplies to your next outpost in a fully upgraded Helicopter.
 
-**Requires Dangerous Horizons. Beta release, provided as-is.**
+**v0.4.9 · ICARUS Week 263 (3.1.1.161784) · Requires Dangerous Horizons**
 
-[Download Helicopter Mount 0.4.5](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.4.5/Helicopter-Mount-0.4.5.zip) · [All releases](https://github.com/VariantCreator/Helicopter-Mount/releases) · [Nexus Mods](https://www.nexusmods.com/icarus/mods/394)
+[Download v0.4.9 for Week 263](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.4.9/Helicopter-Mount-0.4.9-Week-263.zip) · [All releases](https://github.com/VariantCreator/Helicopter-Mount/releases) · [Nexus Mods](https://www.nexusmods.com/icarus/mods/394)
 
-## 📦 Installation
+## Install or update
 
-1. Close ICARUS. In Steam, right-click the game and select **Manage → Browse local files**.
-2. Extract the main ZIP. Put `HelicopterMount_P.pak` in `Icarus\Content\Paks\mods`. Create the `mods` folder if needed.
-3. When updating, replace the old PAK. Restart the game. For co-op, the host or dedicated server and every player need the same build.
+1. Close ICARUS and extract the main ZIP.
+2. In Steam, right-click **ICARUS** and select **Manage → Browse local files**.
+3. Open `Icarus\Content\Paks\mods`. Create the `mods` folder if needed.
+4. Copy `HelicopterMount_P.pak` into that folder, replacing the previous version. Restart ICARUS.
 
-## 🚁 Aircraft
+For co-op, the host or dedicated server and every player need the same build.
 
-Unlock the **Helicopter** in Tier 5 after the Polymerizer and craft it at the Manufacturer. It runs on Refined Oil and starts with one pilot seat, one passenger seat and 250 kg of cargo capacity. Two optional seats bring it up to four people and 750 kg.
+## Flying and hauling
 
-Unlock the **Gyrocopter** in Tier 3 after the Biofuel Can and craft it at the Machining Bench, Fabricator or Manufacturer. It runs on Biofuel, carries one pilot and starts with six slots and 80 kg of cargo capacity. Give it a short takeoff run on level ground and keep forward speed in the air.
+| Tier | Unlock | Where to craft | How to use it |
+| --- | --- | --- | --- |
+| 2 | Parachute | Crafting Bench, Machining Bench, Fabricator or Manufacturer | Keep one on your hotbar. Press **Space** while falling and steer your descent. |
+| 3 | Gyrocopter | Machining Bench, Fabricator or Manufacturer | Fill with Biofuel. Hold **W** for a short takeoff run, then press **Space** to lift off. Keep moving forward. |
+| 4 | HeliPad | Fabricator or Manufacturer | Place outdoors, connect 500 W and stock the cabinet. Park on the H and shut off the engine for repairs and refueling. |
+| 5 | Helicopter | Manufacturer | Fill with Refined Oil. Let the rotors spin up and press **Space** to lift off. Release the movement keys to hover. |
 
-## 🛠️ This release
+Examine either aircraft to choose a **Paint Scheme**, sort regular **Cargo** or spend talent points. Press **C** to switch between cockpit and third-person views.
 
-Added Cargo sorting and 15 paint schemes. Fixed parked Gyrocopters falling through the ground on reload. Packed aircraft show their names and restore your claim when redeployed. Helicopter audio is 20% quieter.
+## What's new in 0.4.9
 
-Built for **ICARUS 3.0.37**. Examine either aircraft to change its **Paint Scheme** or **Sort** regular Cargo. Heavy Cargo keeps its own order.
+**Loadmaster** replaces Cargo Racks. Find it below **Flight Log** in the aircraft's **Skills** tab. Each rank adds regular Cargo slots and makes ore, stone and wood weigh less aboard that aircraft.
 
-## 🔊 Optional Starlink audio
+| Aircraft | Extra slots per rank | Weight reduction by rank |
+| --- | --- | --- |
+| Gyrocopter | 2 | 5%, 10%, 15% |
+| Helicopter | 5 | 10%, 20%, 30% |
 
-If the rotor and engine sounds are missing after a **Starlink 4.3.0** merge, close the game and extract the [Starlink Audio ZIP](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.4.5/Helicopter-Mount-0.4.5-Starlink-Audio.zip). Copy `HelicopterMount.bank` and `GyrocopterMount.bank` into `Icarus\Content\FMOD\Desktop` and restart ICARUS. Each affected player installs the files locally.
+The HeliPad also has a realigned ramp and service screen, a smoother fuel hose and updated metalwork.
+
+## Optional Starlink audio
+
+The main PAK includes both sound banks. If the engines or rotors are silent after a Starlink merge, close ICARUS and extract the [Starlink Audio ZIP](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.4.9/Helicopter-Mount-0.4.9-Starlink-Audio.zip). Copy both `.bank` files to `Icarus\Content\FMOD\Desktop` on each affected PC, then restart the game.
 
 ## Credits
 
