@@ -2,17 +2,13 @@
 
 Scout the treeline in a single-seat Gyrocopter or take three friends and up to 750 kg of supplies to your next outpost in a fully upgraded Helicopter.
 
-**v0.5 · ICARUS Week 263 (3.1.1.161784) · Requires Dangerous Horizons**
+**v0.5.1 · ICARUS Week 264 (3.1.2.161811) · Requires Dangerous Horizons**
 
-[Download v0.5 for Week 263](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.5/Helicopter-Mount-0.5-Week-263.zip) · [All releases](https://github.com/VariantCreator/Helicopter-Mount/releases) · [Nexus Mods](https://www.nexusmods.com/icarus/mods/394)
+[Download v0.5.1 for Week 264](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.5.1/Helicopter-Mount-0.5.1-Week-264.zip) · [All releases](https://github.com/VariantCreator/Helicopter-Mount/releases) · [Nexus Mods](https://www.nexusmods.com/icarus/mods/394)
 
-## What's new in v0.5
+## What's new in v0.5.1
 
-- Reworked the Helicopter's cabin, doors, engine covers and tail boom. Smoothed the rear roof corners and fixed the streaks beside the rear doors.
-- Updated the Gyrocopter's wheels, frame and propeller guard.
-- Added flashing green and amber HeliPad lights. Fixed the ramp collision and added a mask to help keep grass from poking through.
-- You can now deploy either aircraft directly on the HeliPad.
-- Updated the parachute canopy and pack.
+Updated the mod for ICARUS Week 264. Aircraft stats, recipes and talents are unchanged from [v0.5](https://github.com/VariantCreator/Helicopter-Mount/releases/tag/v0.5).
 
 ## Install or update
 
@@ -47,9 +43,9 @@ Find **Loadmaster** below **Flight Log** in the aircraft's **Skills** tab. Each 
 
 ## Optional Starlink audio
 
-The main PAK includes both sound banks. If the engines or rotors are silent after a Starlink merge, close ICARUS and extract the [Starlink Audio ZIP](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.5/Helicopter-Mount-0.5-Starlink-Audio.zip). Copy both `.bank` files to `Icarus\Content\FMOD\Desktop` on each affected PC, then restart the game.
+The main PAK includes both sound banks. If the engines or rotors are silent after a Starlink merge, close ICARUS and extract the [Starlink Audio ZIP](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.5.1/Helicopter-Mount-0.5.1-Starlink-Audio.zip). Copy both `.bank` files to `Icarus\Content\FMOD\Desktop` on each affected PC, then restart the game.
 
-Already installed the v0.4.9 audio files? You can keep them. The sound banks are unchanged.
+You can keep the sound banks from v0.4.9 or v0.5. They haven't changed.
 
 ## Credits
 
