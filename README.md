@@ -27,6 +27,12 @@ Scout the treeline in a single-seat Gyrocopter or take three friends and up to 7
 
 For co-op, the host or dedicated server and every player need the same build. If you merge mods, rebuild your merge with the new PAK and remove the standalone copy.
 
+## 🎮 Optional GamePad Support fix
+
+**Using GamePad Support?** If you see **UNBOUND** under **Click to Unlock**, install the [optional blueprint prompt fix](https://github.com/VariantCreator/Helicopter-Mount/releases/download/v0.5.2/Helicopter-Mount-0.5.2-Week-265-GamePad-Unlock.zip). It restores the mouse prompt and keeps **A** on Xbox and **Cross** on PlayStation. Skip it if you only use Helicopter Mount.
+
+Close ICARUS and extract `ZZ_Variant_Unlock_P.pak` into `Icarus\Content\Paks\mods`. Keep the filename and load it after GamePad Support or your merged PAK. If you merge it, use the fix’s blueprint tooltip. No rebinding is needed.
+
 ## 🚁 Flying and hauling
 
 | Tier | Unlock | Where to craft | How to use it |
